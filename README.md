@@ -23,7 +23,10 @@ El proyecto demuestra habilidades en lógica algorítmica, manipulación de cade
 ### 3. Persistencia e I/O Asíncrono
 * Utiliza el módulo `fs` de Node.js (`fs.readFile` y `fs.writeFile`) para manipular archivos en el disco de manera no bloqueante, optimizando la ejecución en segundo plano.
 
+## Instalación y Configuración
 
+1. Clone el repositorio en su entorno local:
    ```bash
    git clone [https://github.com/andreaquint/Run-length-encoding.git](https://github.com/andreaquint/Run-length-encoding.git)
    cd Run-length-encoding
+
